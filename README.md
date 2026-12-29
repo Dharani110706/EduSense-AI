@@ -1,4 +1,5 @@
-EduSense AI — Intelligent Classroom Image Analytics
+## EduSense AI — Intelligent Classroom Image Analytics
+
 Rule-based, explainable classroom engagement analytics from a single classroom photo: student/face detection, head-pose-based attention scoring, a Classroom Engagement Index (CEI), a visual heatmap, seating-row analytics, AI-generated teacher recommendations, and a downloadable PDF report.
 
 ⚠️ Before you use this on real students
