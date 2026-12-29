@@ -7,7 +7,7 @@ recommendations, and a downloadable PDF report.
 
 ## ⚠️ Before you use this on real students
 
-This tool analyzes faces and estimated attention of real people, most likely minors.
+This tool analyzes faces  and estimated attention of real people, most likely minors.
 Before deploying it in a real classroom:
 
 - **Get consent** from the school/parents per your jurisdiction's rules for
